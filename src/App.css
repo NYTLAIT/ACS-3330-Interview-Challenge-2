@@ -38,6 +38,11 @@ body {
   color: #e94560;
 }
 
+.more-scores {
+  display: flex;
+  flex-direction: column;
+}
+
 /* Game Area */
 .game-area {
   display: flex;
