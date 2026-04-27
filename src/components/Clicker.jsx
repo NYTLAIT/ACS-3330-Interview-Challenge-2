@@ -1,6 +1,7 @@
-function Clicker({ score, setScore, multiplier }) {
+function Clicker({ score, setScore, multiplier, clicks, setClicks }) {
   function handleClick() {
     setScore(score + multiplier)
+    setClicks(clicks + 1)
   }
 
   return (
